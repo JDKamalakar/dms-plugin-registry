@@ -82,6 +82,36 @@ Simple Chinese A-share stock market monitoring plugin
 
 
 
+#### [APOD Wallpaper](https://github.com/kkolsut/ApodWallpaper)
+
+Sets NASA's Astronomy Picture of the Day as your wallpaper and refreshes it daily
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: apodWallpaper
+- name: APOD Wallpaper
+- author: Krzysztof Kolsut
+- compositors: any
+- capabilities: daemon, dankbar-widget, wallpaper-downloader, wallpaper-set
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/kkolsut/ApodWallpaper/0546afbac3db29a7614b4b8449f6a1e51acc6c67/config_screen.png)
+
+</details>
+
+
+
+
+
 #### [Aibou](https://github.com/satoshoe-dev/aibou)
 
 Control Center tile and settings for Aibou, small companions that live behind your windows on niri and dance, climb and play. The companion itself is cloned and linked from the same repository; its README lists what it watches, what the optional chat sends, and the optional tools (claude, playerctl, cava, grim and others).
@@ -147,6 +177,36 @@ Audio visualizer along a screen edge with eight styles, a glow that makes the br
 
 
 
+#### [Browser Glass](https://github.com/lung595/browserGlass)
+
+Translucent glass for Firefox-family browsers on niri (LibreWolf, Firefox, Zen, Floorp, Waterfox): the wallpaper shows blurred through the browser bars and page backgrounds, text, pictures and video stay sharp. Opacity, blur and colours follow DMS, light or dark. Needs DMS background blur on. Writes userChrome.css, userContent.css and user.js in each browser profile and adds an include line to the niri config.kdl. Optional Live control (off by default) installs a companion add-on, signed by Mozilla, and a native messaging host, so the launcher's glass commands apply without a browser restart. If the signed add-on cannot be used (it no longer matches the plugin's extension/ files), an unsigned one is installed instead and add-on signature checks are turned off in the profiles that get it.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: browserGlass
+- name: Browser Glass
+- author: lung595
+- compositors: niri
+- capabilities: daemon, dankbar-widget, theming, launcher
+- dependencies: python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png)
+
+</details>
+
+
+
+
+
 #### [Cava Visualizer](https://github.com/ernestowgg/cava-visualizer)
 
 A simple, customizable audio visualizer for your desktop
@@ -170,36 +230,6 @@ A simple, customizable audio visualizer for your desktop
 <summary>Screenshot</summary>
 
 ![screenshot](https://github.com/ernestowgg/cava-visualizer/blob/main/screenshot.png)
-
-</details>
-
-
-
-
-
-#### [DMS Theme Sync](https://github.com/arqueon/dms-theme-sync)
-
-Auto-sync starts on first load: DMS appearance is applied to GTK, Qt, KDE and Fontconfig, the systemd user environment and environment.d, with include lines added to niri and Hyprland configs and a managed labwc environment block. Optional Matugen folder colors, cursor variants and pre-apply backups.
-
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
-
-- id: dmsThemeSync
-- name: DMS Theme Sync
-- author: arqueon
-- compositors: any
-- capabilities: dankbar-widget, daemon, ipc
-- dependencies: bash, dbus-send
-- distro: any
-
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/arqueon/dms-theme-sync/main/assets/screenshot.png)
 
 </details>
 
@@ -239,16 +269,16 @@ Real-time Ghostty theme management from the navbar
 
 #### [Depthscape](https://github.com/Tz-slayer/depthscape)
 
-AI depth-aware wallpapers: the near part of your wallpaper is redrawn above desktop widgets, so scenery and characters occlude your clock and cards like an iOS depth-effect lock screen.
+Depth-aware wallpaper occlusion and interactive 3D spatial parallax for Dux Shell.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+
 
 - id: depthscape
 - name: Depthscape
 - author: Tz-slayer
 - compositors: niri
-- capabilities: daemon, desktop-widget, ai
-- dependencies: curl, qt6-5compat, cargo
+- capabilities: daemon
+- dependencies: curl
 - distro: any
 
 
@@ -267,11 +297,101 @@ AI depth-aware wallpapers: the near part of your wallpaper is redrawn above desk
 
 
 
+#### [Duck](https://github.com/Gamen0ut/Duck)
+
+A duck in your bar that says quack. Counts your quacks, unlocks 25 achievements, chains combos, and opens a popout with a pond, a quack history and your achievements.
+
+<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+
+- id: duck
+- name: Duck
+- author: Gamen0ut
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Gamen0ut/Duck/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Dux Theme Sync](https://github.com/arqueon/dms-theme-sync)
+
+Auto-sync starts on first load: edits Dux settings and writes GTK, Qt, KDE, Kvantum, Flatpak, Fontconfig, systemd user env, environment.d, and niri/Hyprland/labwc configs, with OKLab surfaces, Niri borders, icons, cursors, backups.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: dmsThemeSync
+- name: Dux Theme Sync
+- author: arqueon
+- compositors: any
+- capabilities: dankbar-widget, daemon, ipc
+- dependencies: bash, dbus-send
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/arqueon/dms-theme-sync/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Dux Widget Dimmer](https://github.com/Octobersbest/dux-widget-dimmer)
+
+Event-driven Rofi-style dimming behind Dux widget panels, without polling or external processes.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: desktopScrim
+- name: Dux Widget Dimmer
+- author: Desktop Scrim contributors
+- compositors: niri, hyprland, sway, mangowc, labwc, miracle-wm, scroll
+- capabilities: daemon
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Octobersbest/dux-widget-dimmer/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [EnderPulse](https://github.com/iquantecho/enderpulse)
 
-A responsive Cava visualizer for DankBar and the desktop
+A responsive Cava visualizer for the Dux bar, dock, and desktop
 
-<strong>requires DMS version</strong>: <em>>=1.5.1</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: enderPulse
 - name: EnderPulse
@@ -320,6 +440,36 @@ Animated wallpaper support using linux-wallpaperengine with Steam Workshop scene
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/sgtaziz/dms-wallpaperengine/refs/heads/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Live Wallpaper Control](https://github.com/Qjs3/liveWallpaperControl)
+
+Control Center tile for linux-wallpaperengine-gui: toggle live wallpapers, switch between them, and pick one from a cached, searchable library.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: liveWallpaperControl
+- name: Live Wallpaper Control
+- author: qjs3
+- compositors: any
+- capabilities: control-center, wallpaper
+- dependencies: linux-wallpaperengine-gui, linux-wallpaperengine
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Qjs3/liveWallpaperControl/main/screenshot.png)
 
 </details>
 
@@ -452,6 +602,41 @@ Themes your system from the currently playing album art
 
 
 
+#### [Niri Parallax](https://github.com/Liao-Ke/dms-niri-parallax)
+
+Image and video wallpaper parallax driven by active niri columns, with optional overview effects; scroll-only and per-workspace framing need a patched niri. Enable DMS Use external manager to activate; Fill mode only; Chinese-only UI.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: niriParallax
+- name: Niri Parallax
+- author: Liao-Ke
+- compositors: niri
+- capabilities: wallpaper
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [NiriParallax](https://github.com/Liao-Ke/dms-niri-parallax/tree/main/NiriParallax) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Liao-Ke/dms-niri-parallax/main/assets/preview.png)
+
+</details>
+
+
+
+
+
 #### [OpenRGB Theme Sync](https://github.com/3DTreeDee/openrgb-theme-sync)
 
 Syncs your DankMaterialShell theme colors with RGB hardware via OpenRGB. Watches theme color changes and applies the configured color to connected devices, with optional per-device modes.
@@ -505,6 +690,36 @@ Save the look of the shell (theme, accent, light or dark, wallpaper, bars, frame
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/satoshoe-dev/dms-profiles/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Rounded Corners](https://github.com/trashcat53/DesktopCorners-DuxLabs-QMS-Plugin.git)
+
+Adds rounded corners to your desktop to mimic round bezels
+
+
+
+- id: roundedCorners
+- name: Rounded Corners
+- author: TrashCat53
+- compositors: niri, mango
+- capabilities: daemon
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://github.com/trashcat53/DesktopCorners-DuxLabs-QMS-Plugin/blob/master/rounded-corners-preview.png?raw=true)
 
 </details>
 
@@ -662,6 +877,36 @@ DankBar widget for linux-wallpaperengine: see what every monitor shows, skip to 
 
 
 
+#### [Wallpaper Span](https://github.com/Yashandyash30/wallpaper_DMS_Plugin)
+
+Multi-monitor image and live mpvpaper wallpaper browser with Spanright alignment, spanning, same-on-all, and per-display modes
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: wallpaperSpan
+- name: Wallpaper Span
+- author: Yashandyash30
+- compositors: any
+- capabilities: wallpaper, daemon, dankbar-widget, control-center
+- dependencies: imagemagick, mpvpaper, ffmpeg
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Yashandyash30/wallpaper_DMS_Plugin/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Wallpaper by Workspace](https://github.com/3DTreeDee/wallpaperByWorkspace)
 
 Sets a different wallpaper per niri workspace, with fixed or alternate mode, optional periodic rotation, and a "show desktop" transition.
@@ -752,18 +997,18 @@ A new fresh daily wallpaper downloaded from a famous portal (Widget)
 
 
 
-#### [Waywallen Theme Sync](https://github.com/Douzend/dms-waywallen-theme)
+#### [Waywallen Theme Sync](https://github.com/Douzend/dux-waywallen-theme)
 
-Syncs DankMaterialShell colors with the wallpaper currently playing in Waywallen.
+Syncs Dux colors with the wallpaper currently playing in Waywallen.
 
-<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
 
 - id: waywallenTheme
 - name: Waywallen Theme Sync
 - author: Douzend
 - compositors: any
 - capabilities: daemon
-- dependencies: waywallen, ffmpeg, sqlite3
+- dependencies: waywallen, sqlite3
 - distro: any
 
 
@@ -774,7 +1019,7 @@ Syncs DankMaterialShell colors with the wallpaper currently playing in Waywallen
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://raw.githubusercontent.com/Douzend/dms-waywallen-theme/main/assets/screenshot.png)
+![screenshot](https://raw.githubusercontent.com/Douzend/dux-waywallen-theme/main/assets/screenshot.png)
 
 </details>
 
@@ -840,6 +1085,41 @@ Close and open animations for windows on niri. There are 13 kinds, among them em
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/satoshoe-dev/dms-window-fx/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Wired (Lain)](https://github.com/Protectore/WiredDMS)
+
+CRT panel that types out Serial Experiments Lain quotes over scanlines, with an optional Japanese line, glitches and a clock.
+
+
+
+- id: lainWidget
+- name: Wired (Lain)
+- author: Protectore
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [dms-plugin](https://github.com/Protectore/WiredDMS/tree/main/dms-plugin) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Protectore/WiredDMS/main/wired.png)
 
 </details>
 
@@ -1126,14 +1406,14 @@ Audiobookshelf client for DankBar: books and podcasts, resume and progress sync,
 
 
 
-#### [DMS Last.fm Scrobbler](https://github.com/arqueon/dms-scrobbler)
+#### [DMS Last.fm & ListenBrainz Scrobbler](https://github.com/arqueon/dms-scrobbler)
 
-Last.fm companion for DMS: scrobbling, love/unlove, profile links and an offline retry queue. Optional remote Now Playing polls Last.fm; optional artwork search sends track metadata to YouTube Music. An optional MPRIS bridge needs a C compiler, libsystemd and json-c headers.
+Last.fm and ListenBrainz companion for DMS: scrobbling, love/unlove feedback sync, Control Center tile, profile links, and a per-service offline retry queue. Optional remote Now Playing polls Last.fm or ListenBrainz; optional artwork search sends track metadata to YouTube Music. An optional MPRIS bridge needs a C compiler, libsystemd and json-c headers.
 
 <strong>requires DMS version</strong>: <em>>=1.5.0</em>
 
 - id: lastfmScrobbler
-- name: DMS Last.fm Scrobbler
+- name: DMS Last.fm & ListenBrainz Scrobbler
 - author: arqueon
 - compositors: any
 - capabilities: daemon, dankbar-widget, control-center, ipc
@@ -1246,6 +1526,96 @@ Desktop media player widget with real-time synced lyrics and Material You 3 desi
 
 
 
+#### [Mic Control](https://github.com/MrAndyVF/dms-mic-control)
+
+Plasma-style microphone indicator: left click mutes the default input, right click opens per-input and per-app volume controls. Handles the EasyEffects virtual source.
+
+<strong>requires DMS version</strong>: <em>>=1.6.3</em>
+
+- id: micControl
+- name: Mic Control
+- author: MrAndyVF
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/MrAndyVF/dms-mic-control/main/assets/MainPanel.png)
+
+</details>
+
+
+
+
+
+#### [NetEase Cloud Music Lyrics](https://github.com/mijiaoqvq/dms-netease-lyrics)
+
+Adds line-synced lyrics from NetEase Cloud Music to the built-in DMS media player.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: neteaseLyrics
+- name: NetEase Cloud Music Lyrics
+- author: mijiaoqvq
+- compositors: any
+- capabilities: lyrics-provider
+- dependencies: python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/mijiaoqvq/dms-netease-lyrics/main/docs/lyrics-providers.png)
+
+</details>
+
+
+
+
+
+#### [Open Orpheus Lyrics](https://github.com/FengYing1314/dms-open-orpheus-lyrics)
+
+Shows Open Orpheus 0.20.0+ lyrics in Dux Shell, preserving local word timing when available. If local lyrics are unavailable, it may send the current track's numeric ID to music.163.com to look up synced lyrics.
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: openOrpheusLyrics
+- name: Open Orpheus Lyrics
+- author: FengYing1314
+- compositors: any
+- capabilities: lyrics-provider
+- dependencies: python3, busctl
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/FengYing1314/dms-open-orpheus-lyrics/main/docs/lyrics-provider.png)
+
+</details>
+
+
+
+
+
 #### [Pure Lyrics](https://github.com/lildengzi/pureLyrics)
 
 A minimal floating desktop widget that displays real-time synced lyrics from multiple sources.
@@ -1269,6 +1639,36 @@ A minimal floating desktop widget that displays real-time synced lyrics from mul
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/lildengzi/pureLyrics/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Pure Lyrics+](https://github.com/lung595/pureLyrics)
+
+Synced lyrics as a desktop widget, built on a copy of DMS's lyrics view and on DMS's LyricsService: word-by-word fill in the theme colour, one colour and side per singer with a singer name chip, player buttons with a switch-source button when several players are open. Optional, off by default: follow the newest player, which also sets DMS's active player.
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: pureLyricsPlus
+- name: Pure Lyrics+
+- author: lung595
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lung595/pureLyrics/main/docs/media/hero-v2.png)
 
 </details>
 
@@ -1556,15 +1956,15 @@ Shows the battery level of a SteelSeries Aerox 3 Wireless Gen 2 mouse in the bar
 
 #### [AiOverviewControl](https://github.com/bernardopg/AiOverviewControl)
 
-Quota, billing and usage for 37 AI providers, including Claude, Codex, Copilot and Gemini, from DankBar
+Quota, billing and usage for 40+ AI providers, including Claude, Codex, Copilot and Gemini, in DankBar and a DankDash card
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: aiOverviewControl
 - name: AiOverviewControl
 - author: Bernardo Gomes
 - compositors: any
-- capabilities: dankbar-widget
+- capabilities: dankbar-widget, dash-card
 - dependencies: bash, jq, curl, sqlite3, flock, secret-tool
 - distro: any
 
@@ -1766,7 +2166,7 @@ Dank Bar widget showing per-CPU-core load as bars with.
 
 #### [CPU Monitor](https://github.com/rollecode/dms-cpu-monitor)
 
-CPU usage as an animated progress bar in your DankBar, updated every second
+CPU usage as an animated progress bar in your DankBar, updated every few seconds from DMS
 
 
 
@@ -2039,6 +2439,36 @@ Real-time UPS status widget via NUT (upsc).
 
 
 
+#### [DeepSeek](https://github.com/opigod/dux-deepseek)
+
+Peak/off-peak countdown for DeepSeek and Ollama Cloud with pricing-page drift checks, official API balance, and platform token usage/cost via a pasted browser session token on undocumented endpoints
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: deepseek
+- name: DeepSeek
+- author: opigod
+- compositors: any
+- capabilities: dankbar-widget, daemon
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/opigod/dux-deepseek/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [DeepSeek Balance](https://github.com/juliuswms/dms-deepseekbalance)
 
 Display your DeepSeek API account balance in the taskbar
@@ -2092,6 +2522,66 @@ DeepSeek Platform API balance, monthly token usage and cost in the DankBar; Play
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/gylove1994/deepseek-dms-widget/master/screenshots/bar-pill.png)
+
+</details>
+
+
+
+
+
+#### [Device Batteries](https://github.com/joshii-h/dms-device-batteries)
+
+Battery levels of Bluetooth devices, Logitech mice and keyboards, Razer mice, USB headsets, your iPhone and AirPods in one bar widget, with a low-battery warning. Optional: solaar, openrazer, headsetcontrol, BlueFerry (+ its AirPods plugin), python-dbus, pyudev
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: deviceBatteries
+- name: Device Batteries
+- author: joshii-h
+- compositors: any
+- capabilities: daemon, dankbar-widget, monitoring
+- dependencies: python3, upower
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/joshii-h/dms-device-batteries/main/assets/popout.png)
+
+</details>
+
+
+
+
+
+#### [Digital Wellbeing Insights](https://github.com/insadamt/wellbeingInsights)
+
+Permanent screen-time history, statistics, and automatic period comparisons using DMS tracking.
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: wellbeingInsights
+- name: Digital Wellbeing Insights
+- author: insadamt
+- compositors: any
+- capabilities: daemon, dash-tab, dash-card
+- dependencies: python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/insadamt/wellbeingInsights/master/screenshots/insights.png)
 
 </details>
 
@@ -2159,14 +2649,44 @@ Monitor disk, ZFS pool, and Nix store usage with smart mount classification and 
 
 
 
-#### [GPU Monitor](https://github.com/rollecode/dms-gpu-monitor)
+#### [Dux Herdr Fleet](https://github.com/arqueon/dux-herdr-fleet)
 
-NVIDIA GPU load as an animated progress bar in your DankBar, updated every second
+Multi-machine and workspace agent monitor for herdr and optional Herdr Desktop App (hc/herdr-app) with live status filters, search, context tokens, machine filter, clickable notifications, and cross-machine pane focus. Switching the herdr window to another machine drives herdr's Go to picker through kitty remote control (needs listen_on); an opt-in setting can use a Wayland virtual keyboard instead. Compositor window focus is Niri-only. Fork of Mor-dev/herdr-agent-monitor.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: duxHerdrFleet
+- name: Dux Herdr Fleet
+- author: arqueon
+- compositors: any
+- capabilities: dankbar-widget, monitoring, ipc
+- dependencies: herdr, python3, jq
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/arqueon/dux-herdr-fleet/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [GPU Monitor (NVIDIA)](https://github.com/rollecode/dms-gpu-monitor)
+
+NVIDIA GPU load as an animated progress bar in your DankBar, with a popout listing per-process GPU use and a button that sends SIGTERM to a user process. Needs nvidia-smi
 
 
 
 - id: gpuMonitor
-- name: GPU Monitor
+- name: GPU Monitor (NVIDIA)
 - author: Rolle Laukkarinen
 - compositors: any
 - capabilities: dankbar-widget
@@ -2212,6 +2732,71 @@ Shows the battery level of connected game controllers
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/Hujair/gameControllerBattery/v1.0.0/dms-screenshot-1773854869435.png)
+
+</details>
+
+
+
+
+
+#### [Gbuds Widget](https://github.com/JessVolet/Gbuds-Widget)
+
+Galaxy Buds battery, controls, desktop widgets, and event popups for Dux Shell. Requires gbuds-cli.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: gbudsWatch
+- name: Gbuds Widget
+- author: JessVolet
+- compositors: any
+- capabilities: daemon, dankbar-widget, desktop-widget
+- dependencies: gbuds-cli, bluez
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/JessVolet/Gbuds-Widget/main/assets/screenshots/control-popout.png)
+
+</details>
+
+
+
+
+
+#### [GoodWe Solar & Battery](https://github.com/beobcode/goodwe-solar-dms)
+
+Real-time local GoodWe inverter telemetry, battery status, and power curves. Requires the user to install python-goodwe and run the included poller.py collector daemon as a user service.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: goodweSolar2
+- name: GoodWe Solar & Battery
+- author: Dominik
+- compositors: any
+- capabilities: dankbar-widget, control-center, dash-card, dash-tab
+- dependencies: python3, python-goodwe
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [plugins/goodweSolar2](https://github.com/beobcode/goodwe-solar-dms/tree/main/plugins/goodweSolar2) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/beobcode/goodwe-solar-dms/main/screenshot.png)
 
 </details>
 
@@ -2564,6 +3149,36 @@ Monitor Nix store disk usage and system generations with integrated system manag
 
 
 
+#### [Ollama Cloud Usage](https://gitlab.com/lobstermane/dms-ollama-usage)
+
+Unofficial Ollama Cloud usage widget for the 5-hour and weekly windows, with used/remaining percentages and per-model request bars. Requires the ollama-cloud-usage helper, built from the plugin repo with Go or Nix; it scrapes ollama.com/settings using a browser session cookie you paste in.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: ollamaUsage
+- name: Ollama Cloud Usage
+- author: lobster-mane
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: ollama-cloud-usage
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://gitlab.com/lobstermane/dms-ollama-usage/-/raw/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [OpenTrackerBar](https://github.com/wsmajt/OpenTrackerBar)
 
 Track AI usage limits via opentracker CLI
@@ -2624,6 +3239,36 @@ Live view of the Bitcoin mempool: the latest block in the middle, the mempool as
 
 
 
+#### [Peripheral Battery](https://github.com/carrotciallo/dms-peripheral-battery)
+
+Reads peripheral battery levels directly from UPower (keyboard, mouse, headset, controller), bypassing the laptop-battery gate so it works on desktops too.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: peripheralBattery
+- name: Peripheral Battery
+- author: carrotciallo
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: upower
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/carrotciallo/dms-peripheral-battery/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [PortWatch](https://github.com/alamin147/PortWatch)
 
 Shows local listening ports and development servers in DankBar, with a popout to stop them safely.
@@ -2647,6 +3292,36 @@ Shows local listening ports and development servers in DankBar, with a popout to
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/alamin147/PortWatch/main/main/docs/portwatch.png)
+
+</details>
+
+
+
+
+
+#### [PortWatch VI](https://github.com/jhannesreimann/dux-portwatch)
+
+Track GTA VI PC port progress in DankBar with data from 4lwayz/portwatch-vi on GitHub and the portwatch-vi.xyz Lab API: PortWatch Lab community scores with RT on/off, ranked builds, builds that need more reports and the points a report earns, Windows/Linux and GPU labels, nominated builds and builds taken off GitHub, the repo tracker with GPU filters and pros/cons, team builds, news, and PortWatch's pinned message.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: portwatchVi
+- name: PortWatch VI
+- author: jhannesreimann
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/jhannesreimann/dux-portwatch/main/assets/screenshot.png)
 
 </details>
 
@@ -2746,7 +3421,7 @@ Realtime throughput and cumulative traffic of your local proxy, tracked via nfta
 
 #### [RAM Monitor](https://github.com/rollecode/dms-ram-monitor)
 
-RAM usage as an animated progress bar in your DankBar, updated every second
+RAM usage as an animated progress bar in your DankBar, with a popout listing per-process memory and a button that sends SIGTERM to a user process
 
 
 
@@ -2926,7 +3601,7 @@ Periodically checks URLs and alerts on unexpected HTTP status
 
 #### [VRAM Monitor](https://github.com/rollecode/dms-vram-monitor)
 
-NVIDIA VRAM usage as an animated progress bar in your DankBar, updated every second
+NVIDIA VRAM usage as an animated progress bar in your DankBar, with a popout listing per-process VRAM and a button that sends SIGTERM to a user process (session processes excluded). Needs nvidia-smi
 
 
 
@@ -3014,6 +3689,36 @@ Shows RTSP camera streams via vlc/ffplay/mpv from the DankBar
 
 
 
+#### [ZMK Dongle Stats](https://github.com/ericklv/zmk-dongle-battery-dux-shell)
+
+Battery level of each half of a ZMK split keyboard that connects through a USB dongle. Reads the dongle's serial port over ZMK Studio RPC instead of BlueZ, and shows each half's outline in the popout. Needs the battery history module in the firmware.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: zmkDongleStats
+- name: ZMK Dongle Stats
+- author: eleve
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/ericklv/zmk-dongle-battery-dux-shell/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [ZmkBattery](https://github.com/ayaOwO/ZmkBattery)
 
 Shows central and peripheral battery levels for a ZMK split keyboard
@@ -3067,6 +3772,36 @@ Shows live agent status (working/idle/blocked/done) across herdr panes in the ba
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/Mor-dev/herdr-agent-monitor/master/assets/popout.png)
+
+</details>
+
+
+
+
+
+#### [niri-duo](https://github.com/Wang-Yang-source/niri-Duo)
+
+Battery arc, Wi-Fi signal and volume dots with unread notifications in one circular, theme-aware DankBar button.
+
+<strong>requires DMS version</strong>: <em>>=1.6.3</em>
+
+- id: combinedStatus
+- name: niri-duo
+- author: Wang-Yang-source
+- compositors: niri
+- capabilities: dankbar-widget, ipc
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Wang-Yang-source/niri-Duo/release/screenshots/dankbar.png)
 
 </details>
 
@@ -3338,11 +4073,41 @@ Quick-add tasks to the aven todo manager from DankLauncher. Pick a project from 
 
 
 
+#### [CalDAV Tasks](https://github.com/brunofin/dms-caldav-tasks)
+
+Manage tasks from multiple CalDAV and Evolution system accounts in grouped, collapsible lists, sorted by open tasks. Evolution system-account support is optional and requires PyGObject and the EDataServer-1.2, ECal-2.0, and ICalGLib-3.0 typelibs from evolution-data-server.
+
+
+
+- id: caldavTasks
+- name: CalDAV Tasks
+- author: Bruno Finger
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: python3, python-caldav
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/brunofin/dms-caldav-tasks/main/assets/screenshot.jpg)
+
+</details>
+
+
+
+
+
 #### [Dank Calendar Agenda](https://github.com/arqueon/dms-dankcalendar)
 
 dcal countdown and scrollable agenda with keyboard navigation, event copying, meeting links and IPC shortcuts; opens events in DankCalendar and keeps the countdown width stable.
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankCalendarAgenda
 - name: Dank Calendar Agenda
@@ -3493,18 +4258,18 @@ List, search, create, and complete dcal tasks from the launcher, with natural la
 
 
 
-#### [GitHub Inbox](https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin)
+#### [Dev Launcher](https://github.com/TMS-Namespace/DuxPlugin-DevLauncher)
 
-View and manage GitHub inbox messages (notifications) from a DMS popup widget
+Swiftly find local Git repositories and recently opened projects and files in IDEs in the Dux launcher (currently supports VS Code, NeoVim, Zed, Rider).
 
-<strong>requires DMS version</strong>: <em>>=1.2.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
-- id: githubInbox
-- name: GitHub Inbox
+- id: devLauncher
+- name: Dev Launcher
 - author: TMS-Namespace
 - compositors: any
-- capabilities: dankbar-widget
-- dependencies: curl, secret-tool, jq, notify-send, file, bash
+- capabilities: daemon, launcher
+- dependencies: find, timeout, stat, which, test, xdg-open, LocalStorage
 - distro: any
 
 
@@ -3515,7 +4280,72 @@ View and manage GitHub inbox messages (notifications) from a DMS popup widget
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin/raw/main/Images/plugin_group_by_date.png)
+![screenshot](https://github.com/TMS-Namespace/DuxPlugin-DevLauncher/raw/main/images/Launcher.png)
+
+</details>
+
+
+
+
+
+#### [Dux Mail](https://github.com/arqueon/dux-mail)
+
+Brings the Dux Mail desktop client into DankBar with live unread counts, per-account filters, and an Inbox/Starred/Drafts triage popout. Requires the Dux Mail app (multi-account Gmail, Microsoft Graph, and IMAP/SMTP mail client with native MCP server).
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: dankmailUnread
+- name: Dux Mail
+- author: arqueon
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: dmail
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [dms-plugin](https://github.com/arqueon/dux-mail/tree/main/dms-plugin) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [GitHub Inbox](https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin)
+
+View and manage GitHub inbox messages (notifications) from a popup
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: githubInbox
+- name: GitHub Inbox
+- author: TMS-Namespace
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: curl, secret-tool, jq, file, bash, nice, cp, find, mkdir, cat, rm, env, sleep
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin/raw/main/images/plugin_group_by_date.png)
 
 </details>
 
@@ -3615,16 +4445,16 @@ IMAP mail reader with built-in email content viewer, server-side read status, an
 
 #### [Sands](https://github.com/lung595/Sands)
 
-Natural-language timers from the launcher (“timer 12 min pasta”, “at 6pm”), a bar pill with a draining ring, and a floating hourglass panel whose sand is synced to the remaining time. Multiple named timers, pause freezes the hourglass, alarm sound of your choice.
+A floating hourglass timer for your bar. Type “timer 20 min pasta” in the launcher, watch the sand fall, freeze it with a pause.
 
-
+<strong>requires DMS version</strong>: <em>>=1.6.0</em>
 
 - id: smartTimer
 - name: Sands
 - author: lung595
 - compositors: any
 - capabilities: dankbar-widget, launcher, daemon
-- dependencies: pw-play
+- dependencies: pw-play, libnotify, glib2
 - distro: any
 
 
@@ -3635,7 +4465,7 @@ Natural-language timers from the launcher (“timer 12 min pasta”, “at 6pm�
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://raw.githubusercontent.com/lung595/Sands/main/screenshot.png)
+![screenshot](https://github.com/lung595/Sands/raw/main/docs/images/registry.png)
 
 </details>
 
@@ -3673,6 +4503,36 @@ Reminds you to alternate between sitting and standing with configurable, idle-aw
 
 
 
+#### [Sticky Notes](https://github.com/iSparsh/dms-stickynotes)
+
+A stack of handwritten-style paper notes on your desktop; peel sheets off and stick them anywhere
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: stickyNotes
+- name: Sticky Notes
+- author: iSparsh
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/iSparsh/dms-stickynotes/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Todo](https://github.com/iskepr/DankTodoLauncher)
 
 A simple todo list plugin to manage, track, and export your daily tasks directly from the launcher.
@@ -3696,6 +4556,36 @@ A simple todo list plugin to manage, track, and export your daily tasks directly
 <summary>Screenshot</summary>
 
 ![screenshot](https://github.com/iskepr/DankTodoLauncher/blob/main/screenshots/tasks.png?raw=true)
+
+</details>
+
+
+
+
+
+#### [Todoist](https://github.com/robwilkerson/dux-todoist)
+
+Todoist tasks in the bar: see what's due, add tasks, and check them off, without the tray icon.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: todoist
+- name: Todoist
+- author: Rob Wilkerson
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: secret-tool
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/robwilkerson/dux-todoist/main/docs/screenshot.png)
 
 </details>
 
@@ -3899,11 +4789,41 @@ Control panel for Acer Nitro/Predator laptops: power profile, fan presets, batte
 
 
 
+#### [Acer Sense Pro](https://github.com/Dhruv1249/dms-acer-sense)
+
+Expanded control center for Acer Nitro/Predator laptops (based on raphamzn/dms-acer-sense): power profiles, custom fans, 4-zone RGB, battery limiter, calibration, LCD overdrive, and GPU mode switching. Installs an optional root helper with a sudoers rule for hardware control.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: acerSensePro
+- name: Acer Sense Pro
+- author: Dhruv1249
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: linuwu-sense, envycontrol, nvidia-utils, pciutils, power-profiles-daemon, sudo, polkit
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Dhruv1249/dms-acer-sense/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [AdGuard VPN](https://github.com/bernardopg/dms-adguard-vpn-plugin)
 
 Control, configure, and monitor adguardvpn-cli directly from DankBar
 
-<strong>requires DMS version</strong>: <em>>=1.4.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: adguardVPplugin
 - name: AdGuard VPN
@@ -3922,6 +4842,36 @@ Control, configure, and monitor adguardvpn-cli directly from DankBar
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/bernardopg/dms-adguard-vpn-plugin/main/docs/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Arch Updates](https://github.com/hbouttev/dms-arch-updates)
+
+Repository, AUR, Flatpak and mise update status for Arch Linux and Arch-based systems such as CachyOS. Checks contact your package mirrors, the AUR, Flatpak remotes and mise's sources. Updates run in your terminal with Arch-Update / Cachy-Update, or directly with your AUR helper or sudo pacman.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: archUpdates
+- name: Arch Updates
+- author: Hadrien Boutteville
+- compositors: any
+- capabilities: daemon, dankbar-widget, dash-tab
+- dependencies: checkupdates, systemd, arch-update or cachy-update (optional), paru, yay or pikaur (optional, AUR), flatpak (optional), mise (optional)
+- distro: arch
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/hbouttev/dms-arch-updates/main/assets/popout.png)
 
 </details>
 
@@ -4264,6 +5214,36 @@ Toggle Niri displays and control monitor hardware brightness, contrast, scale, r
 
 
 
+#### [Display Modes](https://github.com/godsGived/dms-display-modes)
+
+Win+P-style monitor switcher for niri: laptop only, external only, or extended, with the extended layout remembered.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: displayModes
+- name: Display Modes
+- author: godsGived
+- compositors: niri
+- capabilities: dankbar-widget, control-center, launcher, ipc
+- dependencies: niri, jq, bash
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/godsGived/dms-display-modes/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Display Output](https://github.com/xyzsteven/dms-displayoutput)
 
 Manage display outputs (Single Display, Mirror, Extend).
@@ -4328,7 +5308,7 @@ DankBar widget for selecting DMS output profiles.
 
 Software & updates center: rich update cards with release notes, app store for system repos/Flathub/AppImage with ratings and reviews, installed-software management, firmware updates and an action log. Fedora first; Debian/Ubuntu and Arch experimental.
 
-<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankSoftwareDepot
 - name: Dux Software Depot
@@ -4347,6 +5327,36 @@ Software & updates center: rich update cards with release notes, app store for s
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [EasyTier](https://github.com/DotRedstone/dms-plugin-easytier)
+
+Mesh VPN status monitor, profile config assistant, and service controller for EasyTier (starts TUN profiles via pkexec)
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: easytier
+- name: EasyTier
+- author: DotRedstone
+- compositors: any
+- capabilities: dankbar-widget, control-center, vpn, network, monitoring
+- dependencies: easytier-core, easytier-cli, jq, systemd, polkit
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DotRedstone/dms-plugin-easytier/main/assets/preview.png)
 
 </details>
 
@@ -4407,6 +5417,36 @@ Network toggle with Ethernet, WiFi, and Other interfaces (bridges, VLANs, bonds)
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/notherealmarco/dms-plugin-extended-network/refs/heads/main/docs/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Fcitx5 Indicator](https://github.com/Nixie24/dux-plugin-fcitx5-indicator)
+
+Shows the active Fcitx5 input method as a language icon in DankBar
+
+
+
+- id: fcitx5Indicator
+- name: Fcitx5 Indicator
+- author: Nixie24
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: fcitx5-remote, busctl
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Nixie24/dux-plugin-fcitx5-indicator/main/screenshot.png)
 
 </details>
 
@@ -4478,7 +5518,7 @@ Monitor Framework Laptop fan status and switch fw-fanctrl strategies from DankBa
 
 Display public IP address, ISP, and location with a privacy-focused toggle.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: ipIndicator
 - name: IP Indicator
@@ -4761,7 +5801,7 @@ The focused niri workspace as a pill segmented to match its column count, plus a
 
 #### [Orbit Bluetooth](https://github.com/lung595/orbitBluetooth)
 
-A planetary Bluetooth manager: devices float in orbit around your machine, drag one to the center to connect. Headphone noise control, battery time left. Control Center, bar and desktop.
+A planetary Bluetooth manager: devices float in orbit around your machine, drag one to the center to connect. Headphone noise control, live charging, Listen together on up to four outputs. Control Center, bar and desktop.
 
 <strong>requires DMS version</strong>: <em>>=1.6.0</em>
 
@@ -4770,7 +5810,7 @@ A planetary Bluetooth manager: devices float in orbit around your machine, drag 
 - author: lung595
 - compositors: any
 - capabilities: daemon, dankbar-widget, control-center, desktop-widget
-- dependencies: bluez, qt6-multimedia, python3
+- dependencies: bluez, qt6-multimedia, python3, pipewire, wireplumber, pactl, cava
 - distro: any
 
 
@@ -4781,7 +5821,7 @@ A planetary Bluetooth manager: devices float in orbit around your machine, drag 
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://github.com/lung595/orbitBluetooth/raw/main/screenshots/orbit.png)
+![screenshot](https://github.com/lung595/orbitBluetooth/raw/main/screenshots/registry.png)
 
 </details>
 
@@ -4932,6 +5972,36 @@ Comprehensive system update widget backed by the Shelly (ALPM) CLI — pacman, A
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/rdannenbring/dms-shelly-updater/main/preview/updates.png)
+
+</details>
+
+
+
+
+
+#### [Simple Battery Charge Protection](https://github.com/etidona/dms-simple-battery-charge-protection)
+
+One-click battery charge protection: ON stops charging at 80%, OFF charges to 100%. On first use it asks for your password (pkexec) and installs a udev rule in /etc/udev/rules.d that gives your user write access to the battery charge threshold. The rule stays after uninstalling; the README explains how to remove it.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: simpleBatteryChargeProtection
+- name: Simple Battery Charge Protection
+- author: etidona
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: pkexec
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/etidona/dms-simple-battery-charge-protection/main/screenshot.png)
 
 </details>
 
@@ -5161,7 +6231,7 @@ Integrated AI chat assistant with markdown support, multiple AI provider support
 
 Adds a watermark to the bottom-right of the screen
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: activateLinux
 - name: Activate Linux Watermark
@@ -5321,7 +6391,7 @@ Alienware Command Center plugin for DankBar
 
 Play ambient focus sounds with integrated sleep timer and volume control.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: ambientSound
 - name: Ambient Sounds
@@ -5405,6 +6475,66 @@ A QuickShell plugin for DankMaterialShell that tracks anime episode releases and
 <summary>Screenshot</summary>
 
 ![screenshot](https://github.com/RiceaRaul/DMS-AnimeCalendarPlugin/blob/main/screenshots/today-tab.png?raw=true)
+
+</details>
+
+
+
+
+
+#### [App Menu Editor](https://github.com/Fansirsqi/dms-app-menu-editor)
+
+Browse application launchers from user and system directories in a draggable floating overlay, and create or edit user-level .desktop overrides with environment variables and automatic icon detection.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: appMenuEditor
+- name: App Menu Editor
+- author: fansir
+- compositors: any
+- capabilities: dash-tab, launcher, daemon
+- dependencies: python3, kdialog or zenity (optional, file picker), update-desktop-database (optional, desktop database refresh), kbuildsycoca6 or kbuildsycoca5 (optional, KDE menu refresh)
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Fansirsqi/dms-app-menu-editor/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Audio Deck](https://github.com/something1529-jpg/dms-audio-deck)
+
+Pavucontrol-style per-app and per-device mixer with Control Center integration, input/capture controls, and an optional live Cava spectrum.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: audioDeck
+- name: Audio Deck
+- author: ghost
+- compositors: any
+- capabilities: dankbar-widget, control-center
+- dependencies: pipewire, pipewire-utils, cava
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/something1529-jpg/dms-audio-deck/main/screenshots/audio-deck.png)
 
 </details>
 
@@ -5601,7 +6731,7 @@ Search and manage Bitwarden or Vaultwarden using the official Bitwarden CLI, wit
 
 A reactive animated cat that taps along with your keyboard input.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: bongoCat
 - name: Bongo Cat
@@ -5636,7 +6766,7 @@ A reactive animated cat that taps along with your keyboard input.
 
 A guided breathing exercise tool for mindfulness and relaxation.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: breathing
 - name: Breathing Exercise
@@ -5690,6 +6820,36 @@ List and activate open browser tabs from the DMS launcher via tabctl
 <summary>Screenshot</summary>
 
 ![screenshot](https://github.com/kmf/dms-tabs-launcher/blob/main/screenshot.png?raw=true)
+
+</details>
+
+
+
+
+
+#### [C-Key](https://github.com/mcloving-exe/C-Key)
+
+A compact touch bar with a numpad and brightness/volume sliders. Appears while a shortcut is held and types into the focused app. The touchpad-as-bar mode needs the ckeys-hold root service installed separately with sudo (it reads all input devices), plus xdotool and a C compiler; DMS installs only the QML.
+
+<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+
+- id: ckeys
+- name: C-Key
+- author: mcloving-exe
+- compositors: niri
+- capabilities: daemon
+- dependencies: wtype, xdotool
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/mcloving-exe/C-Key/main/screenshot.png)
 
 </details>
 
@@ -5854,9 +7014,9 @@ Courses, grades, upcoming assignments, missing work, and announcements from Canv
 
 #### [Cast](https://github.com/Conava/dux-plugins)
 
-Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files, music, playlists, slideshows and links on Chromecast
+Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files, music, playlists, slideshows and links on Chromecast. Needs cast-helper (AUR package or release download, guided in the plugin settings): https://github.com/Conava/dux-cast#install
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: cast
 - name: Cast
@@ -5980,6 +7140,36 @@ Display Chinese lunar calendar with holiday information in the status bar
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/xxyangyoulin/dms-plugin-ccal/master/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Claude Swap](https://github.com/hfb0/dms-claude-swap)
+
+Switch between Claude Code accounts via claude-swap: per-account 5-hour and weekly usage, one-click switching, and optional auto switch when quota runs out.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: claudeSwap
+- name: Claude Swap
+- author: Henrique Barbosa
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: claude-swap, claude, flock
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/hfb0/dms-claude-swap/main/docs/screenshot.png)
 
 </details>
 
@@ -6337,18 +7527,18 @@ Flexible Custom Widget for Showing Running Apps on Dank Bar
 
 
 
-#### [DMS Agent](https://github.com/Francisdelca/dms-agent)
+#### [CustomMenu](https://github.com/PhulcZ/dms-custom-menu)
 
-AI desktop assistant powered by Claude Code. Floating chat panel for controlling your desktop with natural language — open apps, switch windows, play music, search the web, and more.
+Highly customizable start menu and launcher: search, categories, app tiles and buttons, arranged freely on a grid
 
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
-
-- id: dmsAgent
-- name: DMS Agent
-- author: Francisdelca (Francis)
-- compositors: niri
+- id: customMenu
+- name: CustomMenu
+- author: PhulcZ
+- compositors: hyprland
 - capabilities: dankbar-widget
-- dependencies: claude
+- dependencies: xdg-utils
 - distro: any
 
 
@@ -6359,7 +7549,37 @@ AI desktop assistant powered by Claude Code. Floating chat panel for controlling
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://raw.githubusercontent.com/Francisdelca/dms-agent/main/screenshots/panel.png)
+![screenshot](https://raw.githubusercontent.com/PhulcZ/dms-custom-menu/main/docs/menu.png)
+
+</details>
+
+
+
+
+
+#### [DMS AI Agent](https://github.com/Cha1000000/dms-ai-agent)
+
+AI desktop assistant powered by Claude Code: chat panel that controls your desktop in natural language, with live tool progress, local voice input (Whisper; needs pw-record and the faster-whisper venv from install.sh, or a venv set in the plugin settings), model and effort selection from the CLI, conversation history, and a per-monitor chat you can drag between screens. Tool calls ask for confirmation by default; an optional autonomous mode runs them without asking.
+
+
+
+- id: dmsAgent
+- name: DMS AI Agent
+- author: Cha1000000 (fork of Francisdelca/dms-agent)
+- compositors: niri
+- capabilities: dankbar-widget
+- dependencies: claude, python3, pipewire (pw-record, voice input only), faster-whisper (voice input only, installed into its own venv by install.sh)
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Cha1000000/dms-ai-agent/main/assets/screenshot-answer.png)
 
 </details>
 
@@ -6737,6 +7957,36 @@ Safe one-click cleaner plugin for DankMaterialShell.
 
 
 
+#### [Dank GitHub](https://github.com/Samoggino/dankGithub)
+
+Quick access to your GitHub repositories (public and private) from the launcher. Private repositories need a token, stored in the system keyring; $GH_TOKEN or the gh CLI (gh auth token) are optional fallbacks and may have broader scopes than the read-only token the plugin recommends.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: dankGithub
+- name: Dank GitHub
+- author: Samoggino
+- compositors: any
+- capabilities: launcher
+- dependencies: curl, xdg-utils, libsecret
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Samoggino/dankGithub/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Dank Hermes](https://github.com/huangkaile22-prog/dankhermes)
 
 AI chat sidebar powered by local Hermes agent.
@@ -7053,7 +8303,7 @@ Desktop widget for RSS/Atom feeds with vim-style keyboard navigation, a reading 
 - author: BrendonJL, Xn4m3d, Alessandro Ianne
 - compositors: any
 - capabilities: desktop-widget
-- dependencies: curl
+- dependencies: curl, wl-clipboard
 - distro: any
 
 
@@ -7257,46 +8507,11 @@ GPG/SSH passphrase entry with native DMS modal.
 
 
 
-#### [Dankmail Unread](https://github.com/arqueon/dankmail)
-
-The DankMaterialShell companion shipped with Dankmail: live unread status and quick triage powered by the same dmail daemon.
-
-<strong>requires DMS version</strong>: <em>>=1.6.0</em>
-
-- id: dankmailUnread
-- name: Dankmail Unread
-- author: arqueon
-- compositors: any
-- capabilities: dankbar-widget
-- dependencies: dmail
-- distro: any
-
-
-
-
-> [!NOTE]
-> This plugin is part of a monorepo, please copy the contents of the [dms-plugin](https://github.com/arqueon/dankmail/tree/main/dms-plugin) folder to your `~/.config/dms/plugins/` folder.
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/arqueon/dankmail/main/assets/screenshot.png)
-
-</details>
-
-
-
-
-
 #### [Dankscale](https://github.com/dwright134/dms-dankscale)
 
 Manage your Tailscale network: connect/disconnect, switch accounts, copy device IPs, pick exit nodes, manage routes, control DNS, and send/receive files with Taildrop
 
-<strong>requires DMS version</strong>: <em>>=1.4.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankscale
 - name: Dankscale
@@ -7386,7 +8601,7 @@ A widget that displays a command output on your desktop
 
 Toggle visibility of desktop widget groups as overlay
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: desktopWidgetToggle
 - name: Desktop Widget Toggle
@@ -7692,6 +8907,36 @@ Configurable bar button that opens a dropdown menu of actions, plugin toggles, p
 
 
 
+#### [Dux KeePassXC](https://github.com/darkliquid/keepassxc-dux)
+
+Search and retrieve KeePassXC credentials via Browser Integration and DMS clipboard. Includes an opt-in metadata cache (off by default; writes entry titles, usernames, URLs, and groups unencrypted to the DMS plugin state file if enabled) and an action to enable AllowGetDatabaseEntriesRequest in keepassxc.ini for full entry listing across browser clients. Optional: wtype for User+Tab+Pass auto-type, libsecret for keyring storage.
+
+<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+
+- id: duxKeePassXC
+- name: Dux KeePassXC
+- author: darkliquid
+- compositors: any
+- capabilities: launcher
+- dependencies: keepassxc
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/darkliquid/keepassxc-dux/main/duxKeePassXC.png)
+
+</details>
+
+
+
+
+
 #### [Easy Effects Profile Switcher](https://github.com/jonkristian/dms-easyeffects)
 
 Quick switch between Easy Effects audio profiles
@@ -7756,7 +9001,7 @@ Search and copy 300+ emojis and 100+ unicode characters directly from the launch
 
 Search, copy, and paste emoji from a centered picker.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: emojiPicker
 - name: Emoji Picker
@@ -7886,7 +9131,7 @@ Check for and install Flatpak Updates
 
 Choose color format before picking
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: formatColorPicker
 - name: Format Color Picker
@@ -8044,16 +9289,16 @@ Inspect Gaze face-authentication health and DMS lock integration without changin
 
 #### [GitHub Heatmap Plus](https://github.com/maxlen727/DMS-GitHub_HeatMap_Plus)
 
-GitHub contribution heatmap for DankBar and your desktop, with color-coded activity levels and theme-aware styling.
+GitHub contribution heatmap for DankBar and your desktop, with color-coded activity levels and theme-aware styling. Contribution data is fetched through the third-party github-contributions-api.jogruber.de public API.
 
-
+<strong>requires DMS version</strong>: <em>>=1.5.0</em>
 
 - id: githubHeatmapPlus
 - name: GitHub Heatmap Plus
 - author: maxlen727
 - compositors: any
 - capabilities: dankbar-widget, desktop-widget
-- dependencies: dms
+- dependencies: curl, jq, libnotify, xdg-utils
 - distro: any
 
 
@@ -8095,6 +9340,36 @@ Display GitHub contribution heatmap with color-coded activity levels
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/JDKamalakar/DMS-GitHub_HeatMap/refs/heads/main/assets/POP_Up-UI.png)
+
+</details>
+
+
+
+
+
+#### [GitHub Hub](https://github.com/luckjokerwang/dms-githubhub)
+
+Comprehensive personal GitHub center: classic 7-day bar pill, square 8-week heatmap with hover tooltips, user profile & real-time PR/Issue tracker. When unauthenticated, contribution data falls back to the third-party github-contributions-api.jogruber.de public API.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: githubHub
+- name: GitHub Hub
+- author: luckjokerwang
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: bash, curl, jq, gh, xdg-utils
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/luckjokerwang/dms-githubhub/main/assets/screenshot.png)
 
 </details>
 
@@ -8236,7 +9511,7 @@ Popout translation widget for DankMaterialShell bar. Select text, click the tran
 
 Cozy camera preview with digital zoom, snapshots, and a pinnable floating window.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: handMirror
 - name: Hand Mirror
@@ -8271,7 +9546,7 @@ Cozy camera preview with digital zoom, snapshots, and a pinnable floating window
 
 Hide/Show bar widgets with a click or hover
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: hiddenBar
 - name: Hidden Bar
@@ -8295,6 +9570,36 @@ Hide/Show bar widgets with a click or hover
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/hthienloc/dms-plugins/main/hiddenBar/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Home Assistant](https://github.com/ghosty2004/dms-home-assistant)
+
+Home Assistant inside the DMS dashboard: rooms, lights, climate, security, media and automations with the same icons, colors and controls as the HA frontend
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: homeAssistantDash
+- name: Home Assistant
+- author: ghosty2004
+- compositors: any
+- capabilities: dash-tab, dash-card, dankbar-widget, daemon, ipc
+- dependencies: qt6-websockets
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/ghosty2004/dms-home-assistant/main/screenshots/areas.png)
 
 </details>
 
@@ -8392,6 +9697,36 @@ A widget for displaying your hostname
 
 
 
+#### [Hue Director](https://github.com/max72bra/huedirector)
+
+Control Philips Hue lights, rooms and scenes from the Dux Shell bar, with automations on login, lock, monitor power, sleep, logout, reboot and power off. Talks to the Hue Bridge on the local network (API v2). Pairing finds the bridge through mDNS with avahi-browse (optional) or, if that finds nothing and no IP is entered, through discovery.meethue.com.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: hueDirector
+- name: Hue Director
+- author: maxb
+- compositors: any
+- capabilities: daemon, dankbar-widget
+- dependencies: curl, openssl, systemd
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/max72bra/huedirector/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Hue Manager](https://github.com/derethil/dms-hue-manager)
 
 Control your Philips Hue lights directly from DMS
@@ -8426,7 +9761,7 @@ Control your Philips Hue lights directly from DMS
 
 Drink water reminder and tracker.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: hydrate
 - name: Hydrate
@@ -8612,6 +9947,36 @@ Convert images between formats (PNG, JPG, WEBP, BMP, TIFF) from the DankBar
 
 
 
+#### [Inline Keyboard](https://github.com/LilFishyChan/dms-inline-keyboard)
+
+On-screen touch keyboard. Candidates, preedit and input-method state are drawn inside the keyboard; that part needs fcitx5 plus a separately built companion addon. Optional voice input shells out to fcitx5-vinput's CLI when it is installed. Input-method switching uses busctl from systemd over D-Bus.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: inlineKeyboard
+- name: Inline Keyboard
+- author: LilFishyChan
+- compositors: any
+- capabilities: daemon, ipc, dankbar-widget
+- dependencies: ydotool
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/LilFishyChan/dms-inline-keyboard/main/docs/images/keyboard.png)
+
+</details>
+
+
+
+
+
 #### [Interval Command](https://github.com/corcoran/dms-interval-command)
 
 Run a command on a custom interval and display its output in the bar. Supports multiple instances with different commands.
@@ -8646,7 +10011,7 @@ Run a command on a custom interval and display its output in the bar. Supports m
 
 A lightweight launcher for browsing and copying kaomojis to the clipboard.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: kaomojiPicker
 - name: Kaomoji Picker
@@ -8891,7 +10256,7 @@ Displays LiveChart anime schedule data pulled from a local browser session.
 
 Quickly browse and launch games from your Lutris library.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: lutrisLauncher
 - name: Lutris Launcher
@@ -9151,7 +10516,7 @@ Media controls with full bar volume scroll. Disables workspace scroll.
 
 Download audio and video from web links using yt-dlp
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: mediaDownloader
 - name: Media Downloader
@@ -9182,18 +10547,18 @@ Download audio and video from web links using yt-dlp
 
 
 
-#### [Media Player](https://github.com/arrifat346afs/mediaPlayer)
+#### [Media Player](https://github.com/bernardopg/mediaPlayer)
 
-A desktop media player widget
+Desktop MPRIS player with spinning album art, playback controls, a seekbar and an optional wave background. Uses the shell's media services, hides when nothing is playing.
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: mediaPlayer
 - name: Media Player
-- author: Abdur Rahman Rifat
+- author: Bernardo Gomes (originally by Abdur Rahman Rifat)
 - compositors: any
 - capabilities: desktop-widget
-- dependencies: cava
+- dependencies: 
 - distro: any
 
 
@@ -9204,7 +10569,37 @@ A desktop media player widget
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://raw.githubusercontent.com/arrifat346afs/mediaPlayer/refs/heads/main/screenshot_8.png)
+![screenshot](https://raw.githubusercontent.com/bernardopg/mediaPlayer/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Mini Desktop](https://github.com/KadirJeager/dms-mini-desktop)
+
+A small desktop for any folder plus app shortcuts: one-click app icons on top, the folder's files below, placed freely or sorted, with custom icons, a context menu to create documents, folders and shortcuts, copy/paste, drag and drop and previews; copy and cut need a compositor with ext-data-control-v1
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: miniDesktop
+- name: Mini Desktop
+- author: KadirJeager
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: python-gobject, python-pywayland, wl-clipboard, glib2
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/KadirJeager/dms-mini-desktop/main/assets/screenshot.png)
 
 </details>
 
@@ -9371,7 +10766,7 @@ AI assistant, made to be useful
 
 Quickly toggle and configure display outputs in the Niri Wayland compositor.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: niriDS
 - name: Niri Display Settings
@@ -9587,11 +10982,41 @@ Nothing OS-inspired desktop clock with 6 styles: digital, split, analog, analog 
 
 
 
+#### [OBSBOT Control](https://github.com/hellwand/obsbot4linux-dux)
+
+Control the OBSBOT Tiny 2 Lite webcam through obsbot4linux from a bar widget, a Control Center tile and a desktop preview widget: sleep/wake, AI tracking, zoom, pan/tilt, field of view, HDR, exposure, image, audio, gestures and a live preview. Requires obsbot4linux >= 0.7.3.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: obsbot4linuxDux
+- name: OBSBOT Control
+- author: nofuturekid
+- compositors: any
+- capabilities: dankbar-widget, control-center, desktop-widget
+- dependencies: obsbot4linux, qt6-multimedia
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/hellwand/obsbot4linux-dux/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [OCR Scanner](https://github.com/hthienloc/dms-plugins)
 
 Extract text from clipboard images or local files using Tesseract OCR.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: ocrScanner
 - name: OCR Scanner
@@ -9746,7 +11171,7 @@ A bilingual Persian Jalali calendar with holidays, occasions, custom events, con
 
 Layered Persona 5 / Royal desktop calendar HUD with animated weather
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: persona5Calendar
 - name: Persona 5 Calendar
@@ -9948,7 +11373,7 @@ Display Islamic prayer times from Aladhan API
 - author: muadz
 - compositors: any
 - capabilities: dankbar-widget
-- dependencies: 
+- dependencies: notify-send
 - distro: any
 
 
@@ -9960,6 +11385,101 @@ Display Islamic prayer times from Aladhan API
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/muadzmo/prayertimes/refs/heads/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Prayer Times Enhanced](https://github.com/Amr-Khaled-Ahmed/dms-prayer-times)
+
+Offline Islamic prayer times with a Dankbar countdown, Dashboard tab and card, Athan alerts, and a Quran recitation browser/player. Auto-location requests ip-api.com; Quran audio streams from mp3quran.net. Uses the Egyptian General Authority method.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: prayerTimesEnhanced
+- name: Prayer Times Enhanced
+- author: Amr Khaled Ahmed
+- compositors: any
+- capabilities: dankbar-widget, dash-tab, dash-card
+- dependencies: python3, salat, mpv or ffplay or cvlc
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Amr-Khaled-Ahmed/dms-prayer-times/main/assets/prayer-times-dashboard.png)
+
+</details>
+
+
+
+
+
+#### [Presentation Hub](https://github.com/Miho1254/duxshell-presentor-hub)
+
+Move presentation windows to an audience display, manage a session, and optionally mirror with wl-mirror.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: presentationHub
+- name: Presentation Hub
+- author: Miho1254
+- compositors: niri
+- capabilities: daemon, dankbar-widget
+- dependencies: wl-mirror (optional)
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [presentation-hub](https://github.com/Miho1254/duxshell-presentor-hub/tree/main/presentation-hub) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Miho1254/duxshell-presentor-hub/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Proton Pass](https://github.com/ultherego/dms-proton-pass)
+
+Search Proton Pass logins in the launcher and copy the username, password or OTP code (via pass-cli)
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: protonPass
+- name: Proton Pass
+- author: Ulther Ego
+- compositors: any
+- capabilities: launcher
+- dependencies: pass-cli, jq, wl-clipboard, util-linux
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/ultherego/dms-proton-pass/main/screenshot.png)
 
 </details>
 
@@ -9990,6 +11510,36 @@ Proton VPN client using pVPN backend CLI.
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/JDKamalakar/DMS-Proton_VPN/refs/heads/main/assets/POP-Up_UI.png)
+
+</details>
+
+
+
+
+
+#### [Pull Window](https://github.com/ReyArlena/dux-pull-window)
+
+Launcher plugin to pull windows onto the workspace you are on. Works on Hyprland (0.55+ with a Lua config), Sway, Scroll, MangoWC and niri.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: pullWindow
+- name: Pull Window
+- author: ReyArlena
+- compositors: hyprland, sway, scroll, mangowc, niri
+- capabilities: launcher, daemon, ipc
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/ReyArlena/dux-pull-window/main/assets/screenshot.webp)
 
 </details>
 
@@ -10031,14 +11581,14 @@ Monitor and control your Pulsar X3 gaming mouse
 
 Screenshot annotation and screen recording plugin.
 
-<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: quickCapture
 - name: Quick Capture
 - author: Loc Huynh
 - compositors: any
 - capabilities: daemon, control-center, dankbar-widget
-- dependencies: gpu-screen-recorder, wf-recorder, ffmpeg, imagemagick, img2pdf, tesseract, zbar, curl
+- dependencies: gpu-screen-recorder, wf-recorder, ffmpeg, imagemagick, img2pdf, tesseract, zbar
 - distro: any
 - translations: 🌐 centrally translated via the DMS POEditor project
 
@@ -10461,7 +12011,7 @@ Premium pill-shaped toolbar for quick screenshots and screen recording
 
 Start, stop, and configure screen captures with gpu-screen-recorder on any Wayland compositor. Audio modes: system audio, microphone, both mixed, or both as separate tracks. IPC keybinds and Control Center toggle.
 
-<strong>requires DMS version</strong>: <em>>=1.2.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: screenRecorder
 - name: Screen Recorder
@@ -10547,11 +12097,41 @@ GPU-accelerated monitor recording with VFR, quality and resolution controls, cur
 
 
 
+#### [Screencast Picker](https://github.com/psyreactor/dms-screencastPicker.git)
+
+Screen and window picker for screen sharing on MangoWC (xdg-desktop-portal-wlr), styled like DMS
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: screencastPicker
+- name: Screencast Picker
+- author: psyreactor
+- compositors: mango
+- capabilities: daemon, ipc
+- dependencies: xdg-desktop-portal-wlr, grim
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://github.com/psyreactor/dms-screencastPicker/raw/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Screenkey](https://github.com/hthienloc/dms-plugins)
 
 An always-on-top keystroke and mouse click visualizer for tutorials.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: screenkey
 - name: Screenkey
@@ -10586,7 +12166,7 @@ An always-on-top keystroke and mouse click visualizer for tutorials.
 
 Region screenshot with live annotation: draw while you select. Rectangle, ellipse, line, arrow, pen, highlighter, text, mosaic and numbered markers. The selection stays movable and resizable with the toolbar following it; the result is copied to the clipboard or saved to a file at native resolution.
 
-<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: screenshotPlus
 - name: Screenshot+
@@ -10705,6 +12285,96 @@ A simple widget for controlling audio output and input. Inspired by the audio wi
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/Dadangdut33/dms-plugins/master/SimpleAudioControl/preview/tab-1.png)
+
+</details>
+
+
+
+
+
+#### [Sisyphus](https://github.com/SssiiiSssii1/dms-sisyphus)
+
+An endless animated companion that pushes a boulder uphill as you type; automatic keyboard detection requires input-group access.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: sisyphus
+- name: Sisyphus
+- author: SssiiiSssii1
+- compositors: any
+- capabilities: dankbar-widget, desktop-widget
+- dependencies: libinput, evtest, python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/SssiiiSssii1/dms-sisyphus/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Skykeep Reminders](https://github.com/Dukko/dms-skykeep-reminders)
+
+Your iCloud Reminders in the bar, read from Skykeep's local library: overdue and due-today count, with a popout list
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: skykeepReminders
+- name: Skykeep Reminders
+- author: Dukko
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: skykeep, sqlite3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Dukko/dms-skykeep-reminders/main/docs/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Sleep Time](https://github.com/jw2122-kiwi/SleepTime)
+
+Scheduled wind-down mode with a fullscreen sleep overlay; extend awake time once a day via a hold-to-confirm duration picker.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: sleepTime
+- name: Sleep Time
+- author: jw2122-kiwi
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/jw2122-kiwi/SleepTime/main/screenshots/overlay.png)
 
 </details>
 
@@ -10936,7 +12606,7 @@ Unified DMS system monitor with capabilities to customize resources order, resou
 
 A gentle companion that reminds you to rest your eyes with short and long breaks.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: takeABreak
 - name: Take a Break
@@ -11091,7 +12761,7 @@ Display a customizable countdown timer in the Dankbar. Perfect for tracking impo
 
 A countdown timer with notification support and audio alerts.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: timer
 - name: Timer
@@ -11115,6 +12785,36 @@ A countdown timer with notification support and audio alerts.
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/hthienloc/dms-plugins/main/timer/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Touch](https://github.com/Blakeinstein/dms-plugin-touch)
+
+On-screen keyboard (wvkbd or the Virtual Keyboard plugin), tablet mode and auto-rotation, tested on Hyprland and niri, plus Hyprland-only touch gestures (hyprgrass). Writes ~/.config/hypr/dms/touch.lua, reloaded via hyprpm reload -n on every Hyprland start; the Enable button appends to binds-user.lua, and Install runs hyprpm to fetch and build hyprgrass from GitHub
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: duxTouch
+- name: Touch
+- author: Blakeinstein
+- compositors: hyprland, niri
+- capabilities: daemon, dankbar-widget, control-center, touch
+- dependencies: wvkbd, libinput-tools, iio-sensor-proxy, hyprgrass, systemd
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Blakeinstein/dms-plugin-touch/main/preview.jpg)
 
 </details>
 
@@ -11186,7 +12886,7 @@ Monitor and manage your system trash directly from your status bar. Features rea
 
 Play mechanical keyboard sounds as you type
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: typingSounds
 - name: Typing Sounds
@@ -11529,16 +13229,16 @@ voxtype status plugin for DankBar
 
 #### [WARP Toggle](https://github.com/ahmed-mekky/dms-warp-toggle)
 
-Toggle Cloudflare WARP via warp-cli with real-time status updates
+Toggle Cloudflare WARP via warp-cli with live status, mode switching, and tunnel stats
 
-
+<strong>requires DMS version</strong>: <em>>=1.4.0</em>
 
 - id: warpToggle
 - name: WARP Toggle
 - author: ahmed-mekky
 - compositors: any
-- capabilities: warp-toggle, dankbar-widget
-- dependencies: 
+- capabilities: warp-toggle, dankbar-widget, control-center
+- dependencies: warp-cli
 - distro: any
 
 
@@ -11549,7 +13249,7 @@ Toggle Cloudflare WARP via warp-cli with real-time status updates
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://raw.githubusercontent.com/ahmed-mekky/dms-warp-toggle/main/assets/preview.gif)
+![screenshot](https://raw.githubusercontent.com/ahmed-mekky/dms-warp-toggle/main/assets/screenshot.png)
 
 </details>
 
@@ -11682,6 +13382,36 @@ Display Wayfire workspace switcher in the bar with active/occupied indicators an
 
 
 
+#### [Web Popups](https://github.com/etidona/dms-web-popups)
+
+Open any web app (WhatsApp, Telegram, Discord, Proton Mail or any other site) in a popup next to the bar, one button per app or one group button, with unread badges, notifications, per-app mute and a separate login for each app. Pages are rendered by Qt WebEngine in Python helper processes, one per loaded app, that keep running in the background while the plugin is enabled. Logins and site data are stored in ~/.local/share/webpopups.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: webPopups
+- name: Web Popups
+- author: etidona
+- compositors: any
+- capabilities: dankbar-widget, variants
+- dependencies: python3, python3-pyqt6-webengine, layer-shell-qt, xdg-utils
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/etidona/dms-web-popups/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Web Search](https://github.com/devnullvoid/dms-web-search)
 
 Search the web with 23+ built-in search engines plus custom search engine support with keyword-based selection
@@ -11751,7 +13481,7 @@ WhatsApp provider for the Chat Manager plugin, linking as a companion device. Re
 
 Voice dictation: records your voice, transcribes it locally with whisper.cpp or faster-whisper (or a cloud AI model), and types the result at the cursor
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: whisperer
 - name: Whisperer
@@ -12446,6 +14176,20 @@ Accessible themes conforming to the highest color-contrast standard (WCAG AAA)
 
 
 
+### Okabe-Ito
+
+Colorblind-safe theme built on the Okabe-Ito palette
+
+- **Author:** Loc Huynh
+- **ID:** `okabeIto` **Version:** `1.0.0`
+
+![WCAG AA](https://img.shields.io/badge/WCAG_contrast-AA-green)
+
+
+![Okabe-Ito](themes/okabe-ito/preview.svg)
+
+
+
 ### Oxeo
 
 Oxeo theme DMS port. https://github.com/specialfish9/oxeo-nvim
@@ -12667,6 +14411,34 @@ Resident Evil inspired: Umbrella scarlet accent on graphite black, with T-virus 
 
 
 ![Umbrella Corporation](themes/umbrella-corporation/preview.svg)
+
+
+
+### Valua
+
+A dark teal and green base16 theme by Nonetrix, with a matching light variant
+
+- **Author:** Nonetrix (https://github.com/nonetrix)
+- **ID:** `valua` **Version:** `1.0.0`
+
+![WCAG AA](https://img.shields.io/badge/WCAG_contrast-AA-green)
+
+
+![Valua](themes/valua/preview.svg)
+
+
+
+### caelus
+
+A dark and light port of dacctal's caelus colorscheme: warm amber accents over near-black neutrals, with cream text and muted blue/green status colors. Light mode uses cream surfaces with burnt-orange accents. Original palette: https://git.symlinx.net/daccfiles/tree/.config/nvim-lazy/lua/caelus/init.lua
+
+- **Author:** magma_x
+- **ID:** `caelus` **Version:** `2.0.0`
+
+![WCAG AA](https://img.shields.io/badge/WCAG_contrast-AA-green)
+
+
+![caelus](themes/caelus/preview.svg)
 
 
 

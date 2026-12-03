@@ -79,6 +79,8 @@ Every plugin gets a standardized 960×540 preview card served at `https://api.da
 
 Screenshots of any aspect ratio work well — the card letterboxes them over a blurred backdrop rather than cropping. Capture your plugin in a representative state (popout open, real data visible) on the default dank purple theme where possible.
 
+Show the plugin's interface with enough context to identify it—not the whole desktop. For example, capture its DankBar/Control Center widget, modal, launcher, or settings/result for a background service. Full-screen captures are fine for full-screen plugins.
+
 If you prefer to hand-craft the full card image, there is a web generator at [`https://duxlabs.dev/thumbnail-generator.html`](https://duxlabs.dev/thumbnail-generator.html) that produces cards matching the standard layout (see `docs/PREVIEWS.md` for the exact composition spec).
 
 4. **Validate your plugin locally** before submitting:
@@ -118,7 +120,7 @@ If you prefer to hand-craft the full card image, there is a web generator at [`h
 - Keep descriptions concise and informative
 - Ensure your repository has proper documentation
 - Test that your plugin works with the specified compositors and distros
-- Capture your screenshot in a representative state — popout open, real data visible — ideally on the default dank purple theme (see [Previews](#previews))
+- Capture your screenshot in a representative state — with the relevant plugin interface and real data visible — ideally on the default dank purple theme (see [Previews](#previews))
 - **Prefer Built-in DMS Utilities**: Do not declare external dependencies for capabilities that DMS already provides natively. See [Built-in Alternatives](#built-in-alternatives) below.
 - **IMPORTANT**: The `id` and `name` fields in your registry JSON file **must exactly match** the corresponding fields in your plugin repository's `plugin.json` file
   - For regular plugins: Must match `{repo}/plugin.json`
@@ -306,6 +308,7 @@ Thank you for contributing a theme to the Dux Shell registry!
 - **selectedContainer**, **onSelectedContainer**: the fill and text behind the selected item of every list. Otherwise `secondaryContainer` when it is set and readable, else a 20% `primary` tint on `surfaceContainerHigh` that keeps `surfaceText` at 4.5:1
 - **accentOnSelectedContainer**, **accentOnPrimaryContainer**: accent glyphs on those containers, otherwise `primary` when it reads at 3:1
 - **accents**: categorical badge hues, see the [theme docs](https://duxlabs.dev/docs/dms/custom-themes#accents)
+- **matugen_type**: optional matugen scheme string used when generating app themes (defaults to `scheme-tonal-spot`; supported values: `scheme-tonal-spot`, `scheme-vibrant`, `scheme-content`, `scheme-expressive`, `scheme-fidelity`, `scheme-fruit-salad`, `scheme-monochrome`, `scheme-neutral`, `scheme-rainbow`, `scheme-smart`)
 
 DMS never adjusts a color you set, even one that fails a contrast check. Derivation only fills gaps. The one exception is `onPrimaryContainer` without `softPrimaryContainer`, as noted above.
 
